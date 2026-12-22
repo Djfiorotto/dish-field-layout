@@ -1,0 +1,390 @@
+==================================================
+INFORMACION DEL TRABAJO
+==================================================
+Job ID: 1046821[10].ada
+Instancia: 10
+Fecha de inicio: Thu Dec  3 15:36:49 -03 2026
+Nodo: adagp04
+Usuario: <user>
+
+==================================================
+CARACTERISTICAS DEL PROCESADOR
+==================================================
+Architecture:        x86_64
+CPU op-mode(s):      32-bit, 64-bit
+Byte Order:          Little Endian
+CPU(s):              128
+On-line CPU(s) list: 0-127
+Thread(s) per core:  1
+Core(s) per socket:  64
+Socket(s):           2
+NUMA node(s):        8
+Vendor ID:           AuthenticAMD
+CPU family:          23
+Model:               49
+Model name:          AMD EPYC 7662 64-Core Processor
+Stepping:            0
+CPU MHz:             1996.308
+BogoMIPS:            3992.61
+Virtualization:      AMD-V
+L1d cache:           32K
+L1i cache:           32K
+L2 cache:            512K
+L3 cache:            16384K
+NUMA node0 CPU(s):   0-15
+NUMA node1 CPU(s):   16-31
+NUMA node2 CPU(s):   32-47
+NUMA node3 CPU(s):   48-63
+NUMA node4 CPU(s):   64-79
+NUMA node5 CPU(s):   80-95
+NUMA node6 CPU(s):   96-111
+NUMA node7 CPU(s):   112-127
+Flags:               fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid aperfmperf pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 cqm rdt_a rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local clzero irperf xsaveerptr wbnoinvd amd_ppin arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl umip rdpid overflow_recov succor smca sme sev sev_es
+
+==================================================
+MEMORIA RAM
+==================================================
+              total        used        free      shared  buff/cache   available
+Mem:          502Gi        81Gi       395Gi       4.1Gi        25Gi       412Gi
+Swap:         4.0Gi       901Mi       3.1Gi
+
+==================================================
+SISTEMA OPERATIVO
+==================================================
+NAME="AlmaLinux"
+VERSION="8.10 (Cerulean Leopard)"
+ID="almalinux"
+ID_LIKE="rhel centos fedora"
+VERSION_ID="8.10"
+PLATFORM_ID="platform:el8"
+PRETTY_NAME="AlmaLinux 8.10 (Cerulean Leopard)"
+ANSI_COLOR="0;34"
+LOGO="fedora-logo-icon"
+CPE_NAME="cpe:/o:almalinux:almalinux:8::baseos"
+HOME_URL="https://almalinux.org/"
+DOCUMENTATION_URL="https://wiki.almalinux.org/"
+BUG_REPORT_URL="https://bugs.almalinux.org/"
+
+ALMALINUX_MANTISBT_PROJECT="AlmaLinux-8"
+ALMALINUX_MANTISBT_PROJECT_VERSION="8.10"
+REDHAT_SUPPORT_PRODUCT="AlmaLinux"
+REDHAT_SUPPORT_PRODUCT_VERSION="8.10"
+SUPPORT_END=2029-06-01
+Linux adagp04 4.18.0-553.150.1.el8_10.x86_64 #1 SMP Fri Jul 31 15:23:31 EDT 2026 x86_64 x86_64 x86_64 GNU/Linux
+
+==================================================
+RECURSOS ASIGNADOS POR PBS
+==================================================
+CPU solicitadas: 16
+RAM solicitada: 16 GB
+CPU disponibles para el proceso: 1
+Nodos asignados:
+      1 adagp04
+
+==================================================
+VERSIONES DEL SOFTWARE
+==================================================
+Python 3.10.10
+
+==================================================
+INICIO DE LA OPTIMIZACION
+==================================================
+============================================================
+Instancia: Inst12_80
+Concentradores: 80
+Threads: 16
+TimeLimit: 2100
+============================================================
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value <id>
+Academic license <id> - for non-commercial use only - registered to <user>
+Set parameter NonConvex to value 2
+Set parameter OutputFlag to value 1
+Set parameter Threads to value 16
+Set parameter TimeLimit to value 2100
+Warning: zero or small (< 1e-13) coefficients in quadratic constraints, ignored
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "AlmaLinux 8.10 (Cerulean Leopard)")
+
+CPU model: AMD EPYC 7662 64-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 128 physical cores, 128 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  2100
+NonConvex  2
+Threads  16
+
+Academic license <id> - for non-commercial use only - registered to <user>
+Optimize a model with 62244 rows, 124649 columns and 124488 nonzeros (Min)
+Model fingerprint: 0x8662f010
+Model has 1 linear objective coefficients
+Model has 65646 quadratic constraints
+Variable types: 124649 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  QMatrix range    [1e+00, 2e+00]
+  QLMatrix range   [9e-01, 4e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [3e+00, 1e+01]
+  QRHS range       [6e-01, 6e+02]
+
+
+---------------------------------------------------------------------------
+Multi-objectives: starting optimization (min) with 2 objectives (1 combined)...
+---------------------------------------------------------------------------
+
+Multi-objectives: optimize objective 1 (weighted) ...
+---------------------------------------------------------------------------
+
+Optimize a model with 62244 rows, 124649 columns and 124488 nonzeros (Min)
+Model fingerprint: 0x27c3211a
+Model has 1 linear objective coefficients
+Model has 65646 quadratic constraints
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  QMatrix range    [1e+00, 2e+00]
+  QLMatrix range   [9e-01, 4e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [3e+00, 1e+01]
+  QRHS range       [6e-01, 6e+02]
+
+Presolve removed 62244 rows and 62244 columns
+
+Continuous model is non-convex -- solving as a MIP
+
+
+Presolve removed 62084 rows and 62164 columns
+Presolve time: 0.41s
+Presolved: 274940 rows, 131290 columns, 938980 nonzeros
+Presolved model has 80 quadratic constraint(s)
+Presolved model has 68724 bilinear constraint(s)
+Warning: Model contains variables with very large bounds participating
+         in product terms.
+         Presolve was not able to compute smaller bounds for these variables.
+         Consider bounding these variables or reformulating the model.
+
+Variable types: 131290 continuous, 0 integer (0 binary)
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    2.0884776e+01   0.000000e+00   0.000000e+00     26s
+    6896    2.0884776e+01   0.000000e+00   0.000000e+00     29s
+
+Extra simplex iterations after uncrush: 6896
+Concurrent spin time: 0.02s
+
+Solved with dual simplex
+
+Root relaxation: objective 2.088478e+01, 6896 iterations, 3.08 seconds (5.39 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   20.88478    0 62748          -   20.88478      -     -   28s
+     0     0   20.88478    0 62944          -   20.88478      -     -   31s
+     0     0   20.88478    0 63513          -   20.88478      -     -   34s
+     0     0   20.88478    0 63736          -   20.88478      -     -   35s
+     0     0   20.88478    0 63847          -   20.88478      -     -   38s
+     0     0   20.88478    0 63818          -   20.88478      -     -   39s
+     0     0   20.88478    0 63761          -   20.88478      -     -   42s
+     0     0   20.88478    0 63874          -   20.88478      -     -   43s
+     0     0   20.88478    0 63817          -   20.88478      -     -   44s
+     0     0   20.88478    0 63850          -   20.88478      -     -   44s
+     0     0   20.88478    0 63823          -   20.88478      -     -   45s
+     0     0   20.88478    0 63817          -   20.88478      -     -   46s
+     0     0   20.88478    0 63879          -   20.88478      -     -   47s
+     0     0   20.88478    0 63757          -   20.88478      -     -   47s
+     0     0   20.88478    0 63806          -   20.88478      -     -   48s
+     0     0   20.88478    0 63836          -   20.88478      -     -   48s
+     0     0   20.88478    0 63838          -   20.88478      -     -   48s
+     0     0   20.88478    0 63827          -   20.88478      -     -   49s
+     0     0   20.88478    0 63824          -   20.88478      -     -   49s
+     0     0   20.88478    0 63824          -   20.88478      -     -   49s
+     0     0   20.88478    0 63824          -   20.88478      -     -   49s
+     0     2   20.88478    0 63824          -   20.88478      -     -  187s
+     1     4   20.88478    1 63824          -   20.88478      -   0.0  198s
+     3     7   20.88478    2 63825          -   20.88478      -  76.7  218s
+     6    13   20.88478    3 63895          -   20.88478      -  1115  255s
+    12    23   20.88478    4 63798          -   20.88478      -  1895  299s
+    22    39   20.88478    5 63705          -   20.88478      -  2464  315s
+    38   101   20.88478    6 63781          -   20.88478      -  1693  378s
+   100   214   20.88478   10 63783          -   20.88478      -  1263  482s
+   213   311   20.88478   19 63812          -   20.88478      -   778  708s
+   310  1187   20.88478   21 63352          -   20.88478      -   823 1141s
+  1186  2409   20.88478   35 64060          -   20.88478      -   791 1491s
+  2408  3631   20.88478   70 63691          -   20.88478      -   742 1661s
+  3631  3632   20.88478   26    0          -   20.88478      -   651 1683s
+  3632  3633   20.88478  130    0          -   20.88478      -   651 1746s
+  3633  3633   20.88478   57    0          -   20.88478      -   651 1773s
+  3635  3635   20.88478   67    0          -   20.88478      -   651 1775s
+  3637  3636   20.88478    8    0          -   20.88478      -   650 1788s
+  3638  3637   20.88478   62    0          -   20.88478      -   650 1979s
+
+Explored 3639 nodes (2381080 simplex iterations) in 2100.07 seconds (1778.74 work units)
+Thread count was 16 (of 128 available processors)
+
+Solution count 0
+
+Time limit reached
+Best objective -, best bound 2.088477631085e+01, gap -
+
+---------------------------------------------------------------------------
+Multi-objectives: stopped in 2100.09 seconds (1778.74 work units)
+Time limit reached
+
+{'optimizacion': 'min_radio', 'epsilon': None, 'status': 9, 'tiempo_solver': 2100.3755230903625, 'tiempo_total': 2106.88891450502, 'soluciones': 0, 'threads': 16, 'time_limit': 2100, 'radio': None, 'sombreado': None, 'suma_q': None, 'objetivo': None, 'best_bound': None, 'gap': None, 'gap_absoluto': None}
+Set parameter NonConvex to value 2
+Set parameter OutputFlag to value 1
+Set parameter Threads to value 16
+Set parameter TimeLimit to value 2100
+Warning: zero or small (< 1e-13) coefficients in quadratic constraints, ignored
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "AlmaLinux 8.10 (Cerulean Leopard)")
+
+CPU model: AMD EPYC 7662 64-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 128 physical cores, 128 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  2100
+NonConvex  2
+Threads  16
+
+Academic license <id> - for non-commercial use only - registered to <user>
+Optimize a model with 62244 rows, 124649 columns and 124488 nonzeros (Min)
+Model fingerprint: 0xf5a42b9f
+Model has 1 linear objective coefficients
+Model has 65646 quadratic constraints
+Variable types: 124649 continuous, 0 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  QMatrix range    [1e+00, 2e+00]
+  QLMatrix range   [9e-01, 4e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [3e+00, 1e+01]
+  QRHS range       [6e-01, 6e+02]
+
+
+---------------------------------------------------------------------------
+Multi-objectives: starting optimization (min) with 2 objectives (1 combined)...
+---------------------------------------------------------------------------
+
+Multi-objectives: optimize objective 1 (weighted) ...
+---------------------------------------------------------------------------
+
+Optimize a model with 62244 rows, 124649 columns and 124488 nonzeros (Min)
+Model fingerprint: 0xab3c6e40
+Model has 62244 linear objective coefficients
+Model has 65646 quadratic constraints
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  QMatrix range    [1e+00, 2e+00]
+  QLMatrix range   [9e-01, 4e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [3e+00, 1e+01]
+  QRHS range       [6e-01, 6e+02]
+
+
+Continuous model is non-convex -- solving as a MIP
+
+
+Presolve added 160 rows and 80 columns
+Presolve time: 0.49s
+Presolved: 337184 rows, 193534 columns, 1063468 nonzeros
+Presolved model has 80 quadratic constraint(s)
+Presolved model has 68724 bilinear constraint(s)
+Warning: Model contains variables with very large bounds participating
+         in product terms.
+         Presolve was not able to compute smaller bounds for these variables.
+         Consider bounding these variables or reformulating the model.
+
+Variable types: 193534 continuous, 0 integer (0 binary)
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    0.0000000e+00   0.000000e+00   0.000000e+00     27s
+    4722    0.0000000e+00   0.000000e+00   0.000000e+00     28s
+
+Extra simplex iterations after uncrush: 4722
+Concurrent spin time: 0.03s
+
+Solved with dual simplex
+
+Root relaxation: objective 0.000000e+00, 4722 iterations, 1.84 seconds (3.13 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    0.00000    0 41407          -    0.00000      -     -   28s
+     0     0    0.00000    0 44371          -    0.00000      -     -   32s
+     0     0    0.00000    0 41072          -    0.00000      -     -   33s
+     0     0    0.00000    0 41072          -    0.00000      -     -   34s
+     0     0    0.00000    0 41523          -    0.00000      -     -   34s
+     0     0    0.00000    0 41535          -    0.00000      -     -   35s
+     0     0    0.00000    0 41645          -    0.00000      -     -   35s
+     0     0    0.00000    0 41645          -    0.00000      -     -   35s
+     0     0    0.00000    0 41645          -    0.00000      -     -   36s
+     0     0    0.00000    0 41645          -    0.00000      -     -   36s
+     0     0    0.00000    0 41595          -    0.00000      -     -   37s
+     0     0    0.00000    0 41595          -    0.00000      -     -   37s
+     0     0    0.00000    0 41595          -    0.00000      -     -   37s
+     0     0    0.00000    0 41595          -    0.00000      -     -   38s
+     0     0    0.00000    0 41595          -    0.00000      -     -   38s
+     0     0    0.00000    0 41595          -    0.00000      -     -   38s
+     0     2    0.00000    0 41595          -    0.00000      -     -  134s
+     1     4    0.00000    1 41681          -    0.00000      -  99.0  144s
+     3     8    0.00000    2 41681          -    0.00000      -  34.3  160s
+     7    15    0.00000    3 41655          -    0.00000      -   664  211s
+    14    24    0.00000    4 45214          -    0.00000      -  1947  307s
+    23    31    0.00000    5 46286          -    0.00000      -  4174  336s
+    30    42    0.00000    6 48759          -    0.00000      -  3506  418s
+    41    54    0.00000    7 52457          -    0.00000      -  3056  675s
+    53   268    0.00000    8 54641          -    0.00000      -  2454  763s
+   267   653    0.00000   16 42529          -    0.00000      -   763  889s
+   653   654    0.00000   32    0          -    0.00000      -   606  892s
+   654   655    0.00000   23    0          -    0.00000      -   605  974s
+   655   655    0.00000   16    0          -    0.00000      -   604  997s
+   656   656    0.00000   20    0          -    0.00000      -   603 1058s
+   657   657    0.00000   24    0          -    0.00000      -   602 1171s
+   658   657    0.00000   13    0          -    0.00000      -   601 1176s
+   659   658    0.00000   15    0          -    0.00000      -   600 1218s
+   660   659    0.00000   28    0          -    0.00000      -   599 1223s
+   661   659    0.00000   10    0          -    0.00000      -   598 1261s
+   663   661    0.00000   18    0          -    0.00000      -   596 1265s
+   668   664    0.00000   14    0          -    0.00000      -   592 1271s
+   669   665    0.00000   30    0          -    0.00000      -   591 1282s
+   670   665    0.00000   10    0          -    0.00000      -   590 1868s
+
+Explored 671 nodes (483112 simplex iterations) in 2100.13 seconds (1725.84 work units)
+Thread count was 16 (of 128 available processors)
+
+Solution count 0
+
+Time limit reached
+Best objective -, best bound 0.000000000000e+00, gap -
+
+---------------------------------------------------------------------------
+Multi-objectives: stopped in 2100.14 seconds (1725.84 work units)
+Time limit reached
+
+{'optimizacion': 'min_sombra', 'epsilon': None, 'status': 9, 'tiempo_solver': 2100.413743019104, 'tiempo_total': 2106.9108459688723, 'soluciones': 0, 'threads': 16, 'time_limit': 2100, 'radio': None, 'sombreado': None, 'suma_q': None, 'objetivo': None, 'best_bound': None, 'gap': None, 'gap_absoluto': None}
+Traceback (most recent call last):
+  File "<path>", line 383, in <module>
+    main()
+  File "<path>", line 371, in main
+    resultados = ejecutar_epsilon(
+  File "<path>", line 301, in ejecutar_epsilon
+    raise RuntimeError( "No fue posible obtener ambos extremos." )
+RuntimeError: No fue posible obtener ambos extremos.

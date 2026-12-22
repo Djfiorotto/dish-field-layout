@@ -1,0 +1,3 @@
+optimizacion,epsilon,status,tiempo_solver,tiempo_total,soluciones,threads,time_limit,radio,sombreado,suma_q,objetivo,best_bound,gap,gap_absoluto
+min_radio,,9,2100.446410179138,2101.6748692747205,2,16,2100,16.943138169952146,114.26599882013534,159.0,,,,
+min_sombra,,9,2101.855598926544,2102.42445231881,0,16,2100,,,,,,,
